@@ -1,0 +1,96 @@
+# ============================================================
+# .gitignore — Big Mart Sales Prediction (R Project)
+# ============================================================
+
+# ------------------------------------------------------------
+# R Session Artifacts
+# ------------------------------------------------------------
+.RData
+.Rhistory
+.Rapp.history
+
+# ------------------------------------------------------------
+# RStudio Files
+# ------------------------------------------------------------
+.Rproj.user/
+*.Rproj
+
+# ------------------------------------------------------------
+# Local R Package Library (installed locally, not tracked)
+# ------------------------------------------------------------
+r_library/
+
+# ------------------------------------------------------------
+# Stray Plot Output Files (generated at runtime)
+# ------------------------------------------------------------
+Rplots.pdf
+Rplots.ps
+test.png
+
+# ------------------------------------------------------------
+# Dataset — Raw CSV Files
+# Analytics Vidhya competition data; not for redistribution.
+# See Dataset/README.md for download instructions.
+# ------------------------------------------------------------
+Dataset/*.csv
+
+# ------------------------------------------------------------
+# Results — Intermediate Preprocessed CSV Splits
+# (regenerated automatically when pipeline runs)
+# ------------------------------------------------------------
+Results/train_clean.csv
+Results/train_split.csv
+Results/validation_split.csv
+Results/test_clean.csv
+Results/test_predictions_detailed.csv
+
+# NOTE: final_sales_predictions.csv IS tracked (key deliverable)
+# NOTE: model_evaluation_metrics.csv IS tracked (key deliverable)
+# NOTE: *.rds model files ARE tracked (needed for reproducibility)
+
+# ------------------------------------------------------------
+# Temporary & Backup Files
+# ------------------------------------------------------------
+*.tmp
+*.bak
+*.swp
+*~
+*.log
+
+# ------------------------------------------------------------
+# OS-Specific Files
+# ------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------------------------
+# Sensitive / Local Environment Files
+# ------------------------------------------------------------
+.env
+.env.local
+secrets.*
+credentials.*
+
+# ============================================================
+# IMPORTANT — The following are NOT excluded (tracked by git):
+#   R_Scripts/          — all R source code
+#   Graphs/             — all generated visualizations
+#   Documentation/      — all project documentation
+#   Results/final_sales_predictions.csv
+#   Results/model_evaluation_metrics.csv
+#   Results/model_evaluation_summary.txt
+#   Results/prediction_summary.txt
+#   Results/data_inspection_report.txt
+#   Results/*.rds       — trained model files
+#   main.R              — master orchestrator
+#   install_packages.R  — package installer
+#   .Rprofile           — local library configuration
+#   README.md
+#   LICENSE
+# ============================================================

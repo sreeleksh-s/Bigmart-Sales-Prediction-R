@@ -1,0 +1,76 @@
+========================================================================
+ BIG MART SALES PREDICTION: DATA INSPECTION & INTEGRITY REPORT
+========================================================================
+
+Date: 2026-11-01 11:24:07.303313
+
+Training Data Dimensions: 8523 observations, 12 features
+Testing Data Dimensions:  5681 observations, 11 features
+
+1. MISSING VALUE AUDIT:
+Training Set:
+                                           Variable NA_Count Empty_String_Count
+Item_Identifier                     Item_Identifier        0                  0
+Item_Weight                             Item_Weight     1463                  0
+Item_Fat_Content                   Item_Fat_Content        0                  0
+Item_Visibility                     Item_Visibility        0                  0
+Item_Type                                 Item_Type        0                  0
+Item_MRP                                   Item_MRP        0                  0
+Outlet_Identifier                 Outlet_Identifier        0                  0
+Outlet_Establishment_Year Outlet_Establishment_Year        0                  0
+Outlet_Size                             Outlet_Size        0               2410
+Outlet_Location_Type           Outlet_Location_Type        0                  0
+Outlet_Type                             Outlet_Type        0                  0
+Item_Outlet_Sales                 Item_Outlet_Sales        0                  0
+                          Total_Missing Pct_Missing
+Item_Identifier                       0        0.00
+Item_Weight                        1463       17.17
+Item_Fat_Content                      0        0.00
+Item_Visibility                       0        0.00
+Item_Type                             0        0.00
+Item_MRP                              0        0.00
+Outlet_Identifier                     0        0.00
+Outlet_Establishment_Year             0        0.00
+Outlet_Size                        2410       28.28
+Outlet_Location_Type                  0        0.00
+Outlet_Type                           0        0.00
+Item_Outlet_Sales                     0        0.00
+
+Testing Set:
+                                           Variable NA_Count Empty_String_Count
+Item_Identifier                     Item_Identifier        0                  0
+Item_Weight                             Item_Weight      976                  0
+Item_Fat_Content                   Item_Fat_Content        0                  0
+Item_Visibility                     Item_Visibility        0                  0
+Item_Type                                 Item_Type        0                  0
+Item_MRP                                   Item_MRP        0                  0
+Outlet_Identifier                 Outlet_Identifier        0                  0
+Outlet_Establishment_Year Outlet_Establishment_Year        0                  0
+Outlet_Size                             Outlet_Size        0               1606
+Outlet_Location_Type           Outlet_Location_Type        0                  0
+Outlet_Type                             Outlet_Type        0                  0
+                          Total_Missing Pct_Missing
+Item_Identifier                       0        0.00
+Item_Weight                         976       17.18
+Item_Fat_Content                      0        0.00
+Item_Visibility                       0        0.00
+Item_Type                             0        0.00
+Item_MRP                              0        0.00
+Outlet_Identifier                     0        0.00
+Outlet_Establishment_Year             0        0.00
+Outlet_Size                        1606       28.27
+Outlet_Location_Type                  0        0.00
+Outlet_Type                           0        0.00
+
+2. ITEM_FAT_CONTENT ANOMALY:
+Raw train categories:  LF, low fat, Low Fat, reg, Regular 
+Notice synonymous representations: 'LF', 'low fat', 'Low Fat' and 'reg', 'Regular'
+
+3. OUTLET_SIZE AUDIT:
+Missing Outlet_Size represents empty strings in both train (2,410) and test (1,606).
+
+4. ITEM_VISIBILITY ANOMALY:
+Item_Visibility contains 526 zeroes in train and 353 in test.
+A product displayed in an outlet cannot physically have 0.000 visibility.
+Imputation strategy: Item-level mean visibility replacement.
+========================================================================

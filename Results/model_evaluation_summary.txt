@@ -1,0 +1,30 @@
+========================================================================
+ BIG MART SALES PREDICTION: MODEL TRAINING & EVALUATION REPORT
+========================================================================
+
+Evaluation Timestamp: 2026-11-01 11:25:41.266394
+
+Training Split Size:   6818 observations (80%)
+Validation Split Size: 1705 observations (20%)
+
+--- MODEL 1: MULTIPLE LINEAR REGRESSION ---
+Training RMSE:   $1113.18 | MAE: $809.89 | R^2: 0.5770 | MAPE: 69.13%
+Validation RMSE: $1097.10 | MAE: $783.13 | R^2: 0.5762 | MAPE: 66.75%
+
+--- MODEL 2: RANDOM FOREST REGRESSION ---
+Hyperparameters: ntree = 400, mtry = 4, nodesize = 5
+Training RMSE:   $522.30 | MAE: $362.01 | R^2: 0.9069 | MAPE: 26.43%
+Validation RMSE: $1085.76 | MAE: $757.40 | R^2: 0.5849 | MAPE: 56.06%
+
+--- CHAMPION SELECTION ---
+Selected Champion: Random Forest
+Reason: Lowest Validation RMSE ($1085.76) and Highest Explained Variance R^2 (58.49%).
+
+--- TOP 5 MOST PREDICTIVE FEATURES (Random Forest) ---
+               Feature  %IncMSE IncNodePurity
+              Item_MRP 31.14725    4510588159
+ Price_Per_Unit_Weight 24.83374    1847362837
+           Outlet_Type 23.44103    1919934825
+     Outlet_Identifier 23.20470    2269053072
+           Item_Weight 19.09740     884219816
+========================================================================

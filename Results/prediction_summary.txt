@@ -1,0 +1,61 @@
+========================================================================
+ BIG MART SALES PREDICTION: FINAL TEST PREDICTIONS SUMMARY REPORT
+========================================================================
+
+Generated: 2026-11-01 11:25:45.454003
+
+Total Test Observations Predicted: 5681 items
+Output File: Results/final_sales_predictions.csv
+
+--- PREDICTED SALES SUMMARY STATISTICS ---
+  Statistic Train_Actual_Sales Test_Predicted_Sales
+1       Min              33.29                74.06
+2    Q1.25%             834.25              1108.60
+3    Median            1794.33              2121.60
+4      Mean            2181.29              2191.05
+5    Q3.75%            3101.30              3034.25
+6       Max           13086.96              7258.41
+7        SD            1706.50              1333.70
+
+--- PREDICTIONS BY OUTLET STORE ---
+   Outlet_Identifier Items_Count Total_Predicted_Sales Mean_Sales Min_Sales
+1             OUT027         624             2313513.0  3707.5530  857.3499
+2             OUT017         617             1504839.7  2438.9623  520.1001
+3             OUT049         620             1455413.1  2347.4404  554.4440
+4             OUT035         620             1448148.5  2335.7234  504.8649
+5             OUT013         621             1419561.7  2285.9286  483.9530
+6             OUT046         620             1397860.8  2254.6142  541.0161
+7             OUT045         619             1380447.9  2230.1258  459.3129
+8             OUT018         618             1264649.0  2046.3576  411.2352
+9             OUT010         370              135666.8   366.6669   74.0561
+10            OUT019         352              127257.8   361.5280   78.6571
+   Max_Sales
+1  7258.4148
+2  5336.5783
+3  5097.6470
+4  5375.5919
+5  5346.7037
+6  4945.3953
+7  5206.4208
+8  4127.2517
+9   891.1863
+10  755.3482
+
+--- SAMPLE SUBMISSION PREDICTIONS (First 15 Rows) ---
+ Item_Identifier Outlet_Identifier Item_Outlet_Sales
+           FDW58            OUT049         1729.0882
+           FDW14            OUT017         1610.4957
+           NCN55            OUT010          726.9493
+           FDQ58            OUT017         2269.7487
+           FDY38            OUT027         6779.9404
+           FDH56            OUT046         1855.9250
+           FDL48            OUT018          677.2363
+           FDC48            OUT027         2157.7860
+           FDN33            OUT045         1333.0890
+           FDA36            OUT017         3117.1623
+           FDT44            OUT017         1914.2834
+           FDQ56            OUT045         1520.5321
+           NCC54            OUT019          683.8467
+           FDU11            OUT049         2034.4540
+           DRL59            OUT013          856.7888
+========================================================================
