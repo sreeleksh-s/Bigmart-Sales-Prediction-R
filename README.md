@@ -456,11 +456,11 @@ BigMart_Sales_Prediction/
 
 ## 👤 Author
 
-**[Your Name]**
+**[Sreelekshmi S]**
 
-- 🌐 GitHub: [@your-username](https://github.com/your-username)
-- 💼 LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-- 📧 Email: your.email@example.com
+- 🌐 GitHub: [sreeleksh-s](https://github.com/sreeleksh-s)
+- 💼 LinkedIn: [sreelekshmi-s-0b03543a6](https://linkedin.com/in/sreelekshmi-s-0b03543a6)
+- 📧 Email: sreelekshmis7372@gmail.com
 
 ---
 
