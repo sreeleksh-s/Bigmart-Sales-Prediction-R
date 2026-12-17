@@ -466,8 +466,6 @@ BigMart_Sales_Prediction/
 
 <div align="center">
 
-⭐ **If you found this project helpful, please give it a star!** ⭐
 
-*Built with ❤️ using R*
 
 </div>
